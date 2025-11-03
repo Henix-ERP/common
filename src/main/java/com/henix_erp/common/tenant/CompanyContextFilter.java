@@ -37,7 +37,7 @@ public class CompanyContextFilter extends HttpFilter {
 
             chain.doFilter(request, response);
         } finally {
-            CompanyContext.clear();
+             CompanyContext.clear();
         }
     }
 }
